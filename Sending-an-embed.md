@@ -20,4 +20,6 @@ Then, to send it you just have to pass the Embed variable that we created earlie
 m.reply({embeds: [myEmbed]}, true);
 ```
 
+_Note that "m" is a variable that's inside the function, it can be either a message or an interaction, **do not set m if your variable is not m, use your variable**_
+
 You can send multiple embeds, just, add another embed into the `embeds` array
