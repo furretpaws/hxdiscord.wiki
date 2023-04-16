@@ -11,3 +11,18 @@ You'll have to install the libraries, you can use these commands
 `haxelib install hxdiscord`
 
 Then we can proceed to make a new Haxe file, there's a code in the library repo that you can use
+
+## Responding to a message
+Discord Bots works with events. For example, onMessageCreate, onMemberBan, etc..
+
+Replying to a message will require the onMessageCreate function in your project. It is easy to add one of those.
+For example, let's say that your client variable is called "Client" (Previously declared when initializing the bot).
+To add a function, you have to add a event hook for incoming messages. It is done this way
+
+`Client.onMessageCreate = (m:Message) -> {
+      if (m.content == "hello") {
+          m.reply({content:"Hey there!"}, true);
+      }
+}`
+
+In this piece of code we added a incoming messages event hook, and it is made so if the message equals to "hello", the bot will send a Message Object replying back saying "Hey there!"
