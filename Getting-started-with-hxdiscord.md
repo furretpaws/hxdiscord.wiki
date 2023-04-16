@@ -29,12 +29,12 @@ Another example (actually real):
 ## Responding to a message
 Discord Bots works with events. For example, onMessageCreate, onMemberBan, etc..
 
+**If you made your Main.hx file or whatever it is called from scratch without copying it. You'll have to import this class**
+`import hxdiscord.types.Message;`
+
 Replying to a message will require the onMessageCreate function in your project. It is easy to add one of those.
 For example, let's say that your client variable is called "Client" (Previously declared when initializing the bot).
 To add a function, you have to add a event hook for incoming messages. It is done this way
-
-**If you made your Main.hx file or whatever it is called from scratch without copying it. You'll have to import this class**
-`import hxdiscord.types.Message;`
 
 ```
 Client.onMessageCreate = (m:Message) -> {
