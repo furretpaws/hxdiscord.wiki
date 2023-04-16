@@ -16,6 +16,7 @@ Then we can proceed to make a new Haxe file, there's a code in the library repo 
 Basically, every Discord Bot has to be connected to the Discord Gateway, it's a WebSocket connection, and from there it tells you basically everything that happens. hxdiscord works in this way
 
 If a new event has been detected. hxdiscord will send a event hook function related to that event (And if possible, it contains an object)
+
 Example:
 
 `{"t": "SOMETHING_HAPPENED"} -> (hxdiscord notices) -> onSomethingHappened()`
