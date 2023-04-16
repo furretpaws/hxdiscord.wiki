@@ -12,12 +12,26 @@ You'll have to install the libraries, you can use these commands
 
 Then we can proceed to make a new Haxe file, there's a code in the library repo that you can use
 
+## How does Discord Bots work?
+Basically, every Discord Bot has to be connected to the Discord Gateway, it's a WebSocket connection, and from there it tells you basically everything that happens. hxdiscord works in this way
+
+If a new event has been detected. hxdiscord will send a event hook function related to that event (And if possible, it contains an object)
+Example:
+`{"t": "SOMETHING_HAPPENED"} -> (hxdiscord notices) -> onSomethingHappened()`
+
+Another example (actually real):
+`{"t": "MESSAGE_CREATE"} -> (hxdiscord notices) -> onMessageCreate(m)`
+
+
 ## Responding to a message
 Discord Bots works with events. For example, onMessageCreate, onMemberBan, etc..
 
 Replying to a message will require the onMessageCreate function in your project. It is easy to add one of those.
 For example, let's say that your client variable is called "Client" (Previously declared when initializing the bot).
 To add a function, you have to add a event hook for incoming messages. It is done this way
+
+**If you made your Main.hx file or whatever it is called from scratch without copying it. You'll have to import this class**
+`import hxdiscord.types.Message;`
 
 ```
 Client.onMessageCreate = (m:Message) -> {
