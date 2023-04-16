@@ -17,9 +17,11 @@ Basically, every Discord Bot has to be connected to the Discord Gateway, it's a 
 
 If a new event has been detected. hxdiscord will send a event hook function related to that event (And if possible, it contains an object)
 Example:
+
 `{"t": "SOMETHING_HAPPENED"} -> (hxdiscord notices) -> onSomethingHappened()`
 
 Another example (actually real):
+
 `{"t": "MESSAGE_CREATE"} -> (hxdiscord notices) -> onMessageCreate(m)`
 
 
