@@ -1,5 +1,5 @@
 # Notice
-Before we start, it is recommended to look at some Haxe tutorials if you're new at this, you won't probably understand most of the things if that's the case. Go watch some tutorials then come back later
+Before we start, it is recommended to look at some Haxe tutorials if you're new at this, you won't probably understand most of the things if that's the case. Go watch some tutorials then come back later (https://www.youtube.com/watch?v=I50RiqbzApY&list=PLnweXVCg6yWodTlo3BQXicKJuGrTp_yeV totally recommended)
 
 ## Getting started with hxdiscord
 You will need Haxe installed on your computer (obviously), also it it recommended to install 4.2.5, not 4.3.0, the newer version is kinda broken for hxdiscord
